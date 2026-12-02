@@ -1,6 +1,6 @@
 {
  "https://globalvoices.org/feed/": 15,
- "https://theconversation.com/global/articles.atom": 50,
+ "https://theconversation.com/global/articles.atom": 49,
  "https://theconversation.com/us/politics/articles.atom": 25,
  "https://theconversation.com/uk/politics/articles.atom": 25,
  "https://theconversation.com/us/business/articles.atom": 25,
@@ -14,5 +14,5 @@
  "https://theconversation.com/us/arts/articles.atom": 25,
  "https://theconversation.com/uk/arts/articles.atom": 25,
  "https://theconversation.com/us/education/articles.atom": 25,
- "https://www.propublica.org/feeds/propublica/main": 19
+ "https://www.propublica.org/feeds/propublica/main": 20
 }
